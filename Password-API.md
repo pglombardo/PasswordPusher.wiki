@@ -1,5 +1,3 @@
-## Password API
-
 If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password action with a POST-request. In the development environment you can use this address: http://127.0.0.1:3000/passwords.json
 
 And you will have to send these POST variables:
