@@ -1,3 +1,5 @@
+### Config file
+
 Which database the application uses is specified in `config/database.yml`.  The default configuration has these values for the `private` environment:
 
     base: &base 
@@ -41,3 +43,7 @@ or
     gem "mysql"
 
 and then running `bundle install`.
+
+### Environment Variable
+
+Ruby on Rails applications will also detect and use the `DATABASE_URL` environment variable.  If this is set, it will override the `config/database.yml` settings.  See the [Ruby on Rails documentation](http://edgeguides.rubyonrails.org/configuring.html#configuring-a-database).
