@@ -1,15 +1,25 @@
-If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password action with a POST-request. In the development environment you can use this address: http://127.0.0.1:3000/p.json
+If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password action with a POST-request.
 
-And you will have to send these POST variables:
+The following POST data is required:
 
     password[payload]: test 
     password[expire_after_days]: 60
     password[expire_after_views]: 1337
 
-You can test it in your browsers javascript console by going to the frontpage of Password Pusher and type:
+You can test it in your browsers' Javascript console by going to the frontpage of Password Pusher and enter:
 
-    $.post('http://127.0.0.1:3000/p.json',{ 'password[payload]': 'test', 'password[expire_after_days]': '60', 'password[expire_after_views]': '1337' }, function(data) { alert(data.url_token) } )
+    $.post('https://pwpush.com/p.json',{ 'password[payload]': 'mypassword', 'password[expire_after_days]': '2', 'password[expire_after_views]': '10' }, function(data) { alert(data.url_token) } )
 
-Or do it with curl:
+Or do it via `curl`:
 
-    curl -d -X POST --data "password[payload]=payload&password[expire_after_days]=60&password[expire_after_views]=1337" http://127.0.0.1:3000/p.json
+    curl -X POST --data "password[payload]=mypassword&password[expire_after_days]=2&password[expire_after_views]=10" https://pwpush.com/p.json
+
+### Note
+
+The examples above use `https://pwpush.com/p.json`.  If you are running your own version of PasswordPusher, make sure to change this URL to where you have the application hosted.   The default for the development environment is: `http://127.0.0.1:3000/p.json`.
+
+### See also
+
+Some public tools using this API:
+- [Kamil Procyszyn](https://twitter.com/kprocyszyn/status/970413009511251968) put together a nice PowerShell script for Password Pusher in this [tools repository](https://github.com/kprocyszyn/tools).
+- [lnfnunes](https://github.com/lnfnunes) created a [NodeJS CLI](https://github.com/lnfnunes/pwpush-cli) wrapper for Password Pusher to be easily used in the terminal.
