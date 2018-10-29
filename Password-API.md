@@ -14,6 +14,10 @@ Or do it via `curl`:
 
     curl -X POST --data "password[payload]=mypassword&password[expire_after_days]=2&password[expire_after_views]=10" https://pwpush.com/p.json
 
+### Swift Example
+
+See [this issue](https://github.com/pglombardo/PasswordPusher/issues/94#issuecomment-427871524) where [@broadwaycodez](https://github.com/broadwaycodez) provides a Swift example for accessing the JSON API.
+
 ### Note
 
 The examples above use `https://pwpush.com/p.json`.  If you are running your own version of PasswordPusher, make sure to change this URL to where you have the application hosted.   The default for the development environment is: `http://127.0.0.1:3000/p.json`.
