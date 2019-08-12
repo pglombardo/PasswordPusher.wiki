@@ -1,12 +1,26 @@
-If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password action with a POST-request.
+If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password endpoint (`/p.json`) with a POST-request.
 
-The following POST data is required:
+The following POST data is required for `Content-Type: application/x-www-form-urlencoded`:
 
-    password[payload]: test 
-    password[expire_after_days]: 60
-    password[expire_after_views]: 1337
+    password[payload]: mypassword 
+    password[expire_after_days]: 10
+    password[expire_after_views]: 2
 
-You can test it in your browsers' Javascript console by going to the frontpage of Password Pusher and enter:
+if you are executing a POST with `ContentType: application/json`, instead use valid JSON in the POST body:
+
+```json
+{
+ "password": 
+  {
+    "payload": "mypassword",
+    "expire_after_days": "2",
+    "expire_after_views": "10" 
+   }
+}
+```
+_See also [#106](https://github.com/pglombardo/PasswordPusher/issues/106#issuecomment-520257587) about using JSON with POST._
+
+You can test it in your browsers' Javascript console by going to the front page of Password Pusher and enter:
 
     $.post('https://pwpush.com/p.json',{ 'password[payload]': 'mypassword', 'password[expire_after_days]': '2', 'password[expire_after_views]': '10' }, function(data) { alert(data.url_token) } )
 
