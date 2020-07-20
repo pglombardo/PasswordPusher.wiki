@@ -21,7 +21,7 @@ sudo apt-get install sqlite3 ruby-sqlite3 libsqlite3-ruby libsqlite3-dev
 * [Switch to Another Backend Database](https://github.com/pglombardo/PasswordPusher/wiki/Switch-to-Another-Backend-Database)
 * [Changing the Application environment to Production](https://github.com/pglombardo/PasswordPusher/wiki/Switch-to-Another-Backend-Database)
 
-## Tip
+### Tip
 
 With the internal deploy process described above, SQLite3 is provided by default for a quick and easy setup of the application.
 
