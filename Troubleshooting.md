@@ -19,7 +19,7 @@ sudo apt-get install sqlite3 ruby-sqlite3 libsqlite3-ruby libsqlite3-dev
 ## Running from Source
 
 * [Switch to Another Backend Database](https://github.com/pglombardo/PasswordPusher/wiki/Switch-to-Another-Backend-Database)
-* [Changing the Application environment to Production](Switch to Production Environment)
+* [Changing the Application environment to Production](https://github.com/pglombardo/PasswordPusher/wiki/Switch-to-Another-Backend-Database)
 
 ## Tip
 
