@@ -2,11 +2,14 @@
 
 If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password endpoint (`/p.json`) with a POST-request.
 
-The following POST data is required for `Content-Type: application/x-www-form-urlencoded`:
+The following POST data is available for `Content-Type: application/x-www-form-urlencoded`.  Only `payload` is required.  If the other options are not specified, they will set to the application defaults:
 
     password[payload]: mypassword 
     password[expire_after_days]: 10
     password[expire_after_views]: 2
+    password[note]: 'Reference Note. Encrypted & Visible Only to You. E.g. Employee, Record or Ticket ID etc..'
+    password[retrieval_step]: 'true' or 'false'
+    password[deletable_by_viewer]: 'true' or 'false'
 
 if you are executing a POST with `ContentType: application/json`, instead use valid JSON in the POST body:
 
@@ -16,7 +19,10 @@ if you are executing a POST with `ContentType: application/json`, instead use va
   {
     "payload": "mypassword",
     "expire_after_days": "2",
-    "expire_after_views": "10" 
+    "expire_after_views": "10",
+    "note": "Reference Note. Encrypted & Visible Only to You. E.g. Employee, Record or Ticket ID etc..",
+    "retrieval_step": "true",
+    "deletable_by_viewer": "false"
    }
 }
 ```
