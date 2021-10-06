@@ -54,7 +54,7 @@ See [this issue](https://github.com/pglombardo/PasswordPusher/issues/94#issuecom
 
 ### Note
 
-The examples above use `https://pwpush.com/p.json`.  If you are running your own version of PasswordPusher, make sure to change this URL to where you have the application hosted.   The default for the development environment is: `http://127.0.0.1:3000/p.json`.
+The examples above use `https://pwpush.com/p.json`.  If you are running your own version of PasswordPusher, make sure to change this URL to where you have the application hosted.   The default for the development environment is: `http://127.0.0.1:5100/p.json`.
 
 ### See also
 
