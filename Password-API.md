@@ -54,15 +54,19 @@ Note that destroy is only possible if the option was set (`password[deletable_by
 
 ![Screen Shot 2019-09-30 at 2 12 31 PM](https://user-images.githubusercontent.com/395132/65877692-8fdc0b00-e38c-11e9-98d7-d7f24f8d8772.png)
 
-### Swift Example
+# Query Against Private Instances
+
+If you are running your own private instance, these API calls are available on your instance too.
+
+Just point these calls to your own instance.  e.g. Change the `https://pwpush.com` part to where you host your private instance such as `https://pwpush.mycompany.org/p.json`
+
+The default for the development environment is: `http://127.0.0.1:5100/p.json`.
+
+# Swift Example
 
 See [this issue](https://github.com/pglombardo/PasswordPusher/issues/94#issuecomment-427871524) where [@broadwaycodez](https://github.com/broadwaycodez) provides a Swift example for accessing the JSON API.
 
-### Note
-
-The examples above use `https://pwpush.com/p.json`.  If you are running your own version of PasswordPusher, make sure to change this URL to where you have the application hosted.   The default for the development environment is: `http://127.0.0.1:5100/p.json`.
-
-### See also
+# See also
 
 Some public tools using this API:
 - [Kamil Procyszyn](https://twitter.com/kprocyszyn/status/970413009511251968) put together a nice PowerShell script for Password Pusher in this [tools repository](https://github.com/kprocyszyn/tools).
