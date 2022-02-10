@@ -68,7 +68,4 @@ See [this issue](https://github.com/pglombardo/PasswordPusher/issues/94#issuecom
 
 # See also
 
-Some public tools using this API:
-- [Kamil Procyszyn](https://twitter.com/kprocyszyn/status/970413009511251968) put together a nice PowerShell script for Password Pusher in this [tools repository](https://github.com/kprocyszyn/tools).
-- [lnfnunes](https://github.com/lnfnunes) created a [NodeJS CLI](https://github.com/lnfnunes/pwpush-cli) wrapper for Password Pusher to be easily used in the terminal.
-- [Pavel Garmashov](https://github.com/pgarm) authored a [PoSH Module](https://github.com/pgarm/pwposh) that uses the REST API.
+The [Tools](https://pwpush.com/en/pages/tools) page on pwpush.com summarizes many of the existing 3rd party tools as well.
