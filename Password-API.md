@@ -1,3 +1,8 @@
+
+Password Pusher now has an authenticated JSON API.  The new API documentation is available at `/api` on any private instance or always available at https://pwpush.com/api
+
+The following documentation is still valid but hasn't been updated yet to describe the new calls available with authentication (but available in the above link).
+
 # Overview
 
 If you wish to automate creation of passwords, you can do so through the JSON API.  It is done by hitting the password endpoint (`/p.json`) with a POST-request.
