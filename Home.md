@@ -5,7 +5,7 @@ The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/
 
 # How To
 
-* Set a [[custom encryption key for private instances|custom-encryption-key]]
+* Set a [[custom encryption key for private instances|How-to-Set-a-Custom-Encryption-Key-For-a-Private-Instance]]
 
 # Integrations
 
