@@ -3,9 +3,12 @@
 
 The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/Password-API)
 
-# How To
+# Self-hosted/Private Instance "How To's"
 
-* Set a [[custom encryption key for private instances|How-to-Set-a-Custom-Encryption-Key-For-a-Private-Instance]]
+* Set a [[custom encryption key|How-to-Set-a-Custom-Encryption-Key-For-a-Private-Instance]]
+* [[Change application defaults|How-to-Change-Application-Defaults]]
+* [[Enable logins|How-To-Enable-Logins-for-a-Private-Instance]]
+* [[Rebrand the application|How-to-Re-brand-a-Private-Instance]]
 
 # Integrations
 
