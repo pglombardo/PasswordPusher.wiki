@@ -10,7 +10,9 @@ If you are using the Docker containers, then you can ignore this page.  Password
 
 See also the [Docker compose files](https://github.com/pglombardo/PasswordPusher/tree/master/containers/docker) available in the respective container directory which will launch a fully configured application instance.
 
-### Config file
+# Development Resources
+
+## Config file
 
 Which database the application uses is specified in `config/database.yml`.  The default configuration has these values for the `private` environment:
 
@@ -56,6 +58,6 @@ or
 
 and then running `bundle install`.
 
-### Environment Variable
+## Environment Variable
 
 Ruby on Rails applications will also detect and use the `DATABASE_URL` environment variable.  If this is set, it will override the `config/database.yml` settings.  See the [Ruby on Rails documentation](http://edgeguides.rubyonrails.org/configuring.html#configuring-a-database).
