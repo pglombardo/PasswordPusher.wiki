@@ -35,7 +35,7 @@ heroku run --app=mypwp rails delete_expired_and_anonymous
 
 * These tasks will delete unnecessary data from your Password Pusher instance.  You should make a backup of your data as a precaution before running these tasks.  I run these tasks daily on pwpush.com so they are tested and reliable.
 
-* When a user requests to see a secret URL, the application validates if that password has expired.  If so, the push payload is deleted from the database and the user gets the "This secret link has expired" message.  The `daily_expiration` task serves to expire passwords preemptively which saves on some CPU and database calls ahead of time.
+* When a user requests to see a secret URL of an unexpired push, the application validates if that password should be expired by re-validating the expiration settings.  If the push is past it's expiration, the push payload is deleted from the database and the user gets the "This secret link has expired" message.  The `daily_expiration` task serves to expire passwords _preemptively_ which saves on some CPU and database calls ahead of time.
 
 * The secret URLs for deleted records will still show the "This Secret Link Has Expired" message as that is the default even when the secret URL is not found.  This is done for two reasons:
 
