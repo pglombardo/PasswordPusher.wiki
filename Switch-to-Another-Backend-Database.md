@@ -1,6 +1,6 @@
 # Overview
 
-This page explains how to change the database backend if you are developing the application or running from source code.
+This page explains how to change the database backend _if you are developing the application or running from source code_.
 
 If you are using the Docker containers, then you can ignore this page.  Password Pusher already provides pre-built Docker containers configured for various backends:
 
