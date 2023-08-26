@@ -1,5 +1,37 @@
 # 🔦 Troubleshooting
 
+## Self Hosted: Stuck on "Pushing" When Pushing a Password (Text) or URL
+
+There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose and reproduce.
+
+
+## Self Hosted: Stuck on "Pushing" When Pushing a File
+
+There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose and reproduce.
+
+To push files, the application uses direct file uploads to storage from the browser.  This requires a CORs configuration.
+
+To know if you are having a CORs issue, check your browser console.  After being stuck on "Pushing..." the browser console will show an error similar to:
+
+<img width="864" alt="Screenshot 2023-08-09 at 18 46 23" src="https://github.com/pglombardo/PasswordPusher/assets/395132/f0d5aa6c-82d7-4876-b936-0259e03d1be4">
+
+The address `http://127.0.0.1` in your case would be the URL where you are hosting the application.
+
+If you are using "local" storage this is not an issue for you.
+
+If you are using `amazon`, `google` or `microsoft` for your `PWP__FILES__STORAGE` value read on.
+
+Make sure that you have CORS configured for your backend storage.  [This is the relevant documentation](https://github.com/pglombardo/PasswordPusher/blob/master/Configuration.md#enabling-file-pushes) for your storage backend with instructions on how to configure CORS for your backend storage.
+
+If this doesn't apply or the solution doesn't resolve the issue for you, please file a new issue with the following information:
+
+1. Docker container image and version running
+2. Proxy in use and the relevant config
+3. A copy of the browser console log
+4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
+
+Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
+
 ## Command not found: bundle
 
 If you get something like `Command not found: bundle`, then you need to run
