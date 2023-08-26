@@ -45,7 +45,7 @@ then the application most likely hit throttling limits.
 
 Increase the throttling limits by setting `PWP__THROTTLING__SECOND` to a greater value (e.g `20`)
 
-If that doesn't resolve the issue, consider issue #1387 and if it applies to you.
+If that doesn't resolve the issue, consider issue [#1387](https://github.com/pglombardo/PasswordPusher/issues/1387) and if it applies to you.
 
 #### File an issue so we can investigate
 
