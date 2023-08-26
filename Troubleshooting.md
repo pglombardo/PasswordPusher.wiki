@@ -33,9 +33,9 @@ If you are getting `403 Forbidden` similar to the following:
 
 <img width="456" alt="Screenshot 2023-08-26 at 11 26 43" src="https://github.com/pglombardo/PasswordPusher/assets/395132/50649a90-ee8a-4f97-886b-89f571ecb5e2">
 
-then the application couldn't write the uploaded file to the destination location.
+then the application most likely hit throttling limits.
 
-TBD
+Fix: Increase the throttling limits by setting `PWP__THROTTLING__SECOND` to a greater value (e.g `20`)
 
 ### When Using `amazon`, `google` or `microsoft` Storage
 
