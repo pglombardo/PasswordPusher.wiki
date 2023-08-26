@@ -1,5 +1,9 @@
 # 🔦 Troubleshooting
 
+## Self Hosted with Proxy: Getting `http` URL for `https` hosted application
+
+Make sure to have your proxy forward the `X-Forwarded-Host`, `X-Forwarded-Port` and `X-Forwarded-Proto` HTTP headers to the backend application.  This will allow the application to generate proper URLs.  See the [Proxies section in the Configuration.md](https://github.com/pglombardo/PasswordPusher/blob/master/Configuration.md#proxies) document for more information and an alternative option.
+
 ## Self Hosted: Stuck on "Pushing" When Pushing a Password (Text)
 
 There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose, reproduce and is currently being investigated.
