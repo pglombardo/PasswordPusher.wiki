@@ -46,6 +46,19 @@ Tip: You can alternatively have the container verbosely log to STDOUT by setting
 
 Related issues: https://github.com/pglombardo/PasswordPusher/issues/794
 
+## Informational: Unexpected "This link has expired" for Secret URL
+
+**404 == Link Expired (Security Feature)**
+
+The application will always show "Expired" for non existent pushes:
+
+https://pwpush.com/p/doesnotexist
+https://pwpush.com/f/doesnotexisteither
+
+This is a security feature to obfuscate where pushes may have existed in the past.
+
+So if you are getting the "expired" message for Secret URLs, it just means the Secret URL wasn't found and this is likely not the root cause of the issue.
+
 ## Command not found: bundle
 
 If you get something like `Command not found: bundle`, then you need to run
