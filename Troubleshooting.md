@@ -14,6 +14,8 @@ There has been an ongoing issue when self-hosted with a proxy that the "Push" bu
 2. Increase the per second throttling limit to a higher value: `PWP__THROTTLING__SECOND=20`
 3. Validate that the problem still occurs _without_ a proxy (to reduce the problem area)
 
+## File an issue so we can investigate
+
 To help in diagnosing, please file a new issue with the following information:
 
 1. Docker container image and version running
@@ -39,11 +41,15 @@ If you are getting `403 Forbidden` similar to the following:
 
 then the application most likely hit throttling limits.
 
-Fix: Increase the throttling limits by setting `PWP__THROTTLING__SECOND` to a greater value (e.g `20`)
+### The Fix
+
+Increase the throttling limits by setting `PWP__THROTTLING__SECOND` to a greater value (e.g `20`)
 
 If that doesn't resolve the issue, consider issue #1387 and if it applies to you.
 
-If still no solution, please file a [new issue](https://github.com/pglombardo/PasswordPusher/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) with the following information:
+## File an issue so we can investigate
+
+If still no solution has been found, please file a [new issue](https://github.com/pglombardo/PasswordPusher/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) with the following information:
 
 1. Docker container image and version running
 2. Proxy in use and the relevant config
