@@ -1,9 +1,21 @@
 # 🔦 Troubleshooting
 
-## Self Hosted: Stuck on "Pushing" When Pushing a Password (Text) or URL
+## Self Hosted: Stuck on "Pushing" When Pushing a Password (Text)
 
-There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose and reproduce.
+There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose, reproduce and is currently being investigated.
 
+To help in diagnosing, please file an issue with the following information:
+
+1. Docker container image and version running
+2. Proxy in use and the relevant config
+3. A copy of the browser console log
+4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
+
+Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
+
+This wiki entry will be updated as the investigation progresses.
+
+Related issues: https://github.com/pglombardo/PasswordPusher/issues/1193
 
 ## Self Hosted: Stuck on "Pushing" When Pushing a File
 
@@ -31,6 +43,8 @@ If this doesn't apply or the solution doesn't resolve the issue for you, please 
 4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
 
 Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
+
+Related issues: https://github.com/pglombardo/PasswordPusher/issues/794
 
 ## Command not found: bundle
 
