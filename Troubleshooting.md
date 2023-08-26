@@ -15,6 +15,8 @@ To help in diagnosing, please file an issue with the following information:
 3. A copy of the browser console log
 4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
 
+Also help reduce the problem area by testing if the problem occurs when using the application _without_ a proxy.
+
 Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
 
 This wiki entry will be updated as the investigation progresses.
@@ -45,6 +47,8 @@ If this doesn't apply or the solution doesn't resolve the issue for you, please 
 2. Proxy in use and the relevant config
 3. A copy of the browser console log
 4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
+
+Also help reduce the problem area by testing if the problem occurs when using the application _without_ a proxy.
 
 Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
 
