@@ -8,14 +8,18 @@ Make sure to have your proxy forward the `X-Forwarded-Host`, `X-Forwarded-Port` 
 
 There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose, reproduce and is currently being investigated.
 
-To help in diagnosing, please file an issue with the following information:
+### Things to Try
+
+1. Check the browser console for error messages
+2. Increase the per second throttling limit to a higher value: `PWP__THROTTLING__SECOND=20`
+3. Validate that the problem still occurs _without_ a proxy (to reduce the problem area)
+
+To help in diagnosing, please file a new issue with the following information:
 
 1. Docker container image and version running
 2. Proxy in use and the relevant config
 3. A copy of the browser console log
 4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
-
-Also help reduce the problem area by testing if the problem occurs when using the application _without_ a proxy.
 
 Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
 
@@ -36,6 +40,17 @@ If you are getting `403 Forbidden` similar to the following:
 then the application most likely hit throttling limits.
 
 Fix: Increase the throttling limits by setting `PWP__THROTTLING__SECOND` to a greater value (e.g `20`)
+
+If that doesn't resolve the issue, consider issue #1387 and if it applies to you.
+
+If still no solution, please file a [new issue](https://github.com/pglombardo/PasswordPusher/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) with the following information:
+
+1. Docker container image and version running
+2. Proxy in use and the relevant config
+3. A copy of the browser console log
+4. Set the environment variables `PWP__LOG_TO_STDOUT=true`, `PWP__LOG_LEVEL=debug` and reproduce the error (to generate debug logs)
+5. Attach the container log output to the new issue
+4. As a secondary option, the standard application log is available inside the container at `/opt/PasswordPusher/log/*.log`
 
 ### When Using `amazon`, `google` or `microsoft` Storage
 
