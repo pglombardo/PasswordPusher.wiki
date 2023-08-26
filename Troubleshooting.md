@@ -27,6 +27,18 @@ Related issues: https://github.com/pglombardo/PasswordPusher/issues/1193
 
 There has been an ongoing issue when self-hosted with a proxy that the "Push" button would get stuck in "Pushing...".  This is has been hard to diagnose and reproduce.
 
+### When Using `local` Storage
+
+If you are getting `403 Forbidden` similar to the following:
+
+<img width="456" alt="Screenshot 2023-08-26 at 11 26 43" src="https://github.com/pglombardo/PasswordPusher/assets/395132/50649a90-ee8a-4f97-886b-89f571ecb5e2">
+
+then the application couldn't write the uploaded file to the destination location.
+
+TBD
+
+### When Using `amazon`, `google` or `microsoft` Storage
+
 To push files, the application uses direct file uploads to storage from the browser.  This requires a CORs configuration.
 
 To know if you are having a CORs issue, check your browser console.  After being stuck on "Pushing..." the browser console will show an error similar to:
@@ -34,8 +46,6 @@ To know if you are having a CORs issue, check your browser console.  After being
 <img width="864" alt="Screenshot 2023-08-09 at 18 46 23" src="https://github.com/pglombardo/PasswordPusher/assets/395132/f0d5aa6c-82d7-4876-b936-0259e03d1be4">
 
 The address `http://127.0.0.1` in your case would be the URL where you are hosting the application.
-
-If you are using "local" storage this is not an issue for you.
 
 If you are using `amazon`, `google` or `microsoft` for your `PWP__FILES__STORAGE` value read on.
 
