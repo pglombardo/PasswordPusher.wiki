@@ -19,9 +19,9 @@ To help in diagnosing, please file a new issue with the following information:
 1. Docker container image and version running
 2. Proxy in use and the relevant config
 3. A copy of the browser console log
-4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
-
-Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
+4. Set the environment variables `PWP__LOG_TO_STDOUT=true`, `PWP__LOG_LEVEL=debug` and reproduce the error (to generate debug logs)
+5. Attach the container log output to the new issue
+4. As a secondary option, the standard application log is available inside the container at `/opt/PasswordPusher/log/*.log`
 
 This wiki entry will be updated as the investigation progresses.
 
