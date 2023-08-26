@@ -14,7 +14,7 @@ There has been an ongoing issue when self-hosted with a proxy that the "Push" bu
 2. Increase the per second throttling limit to a higher value: `PWP__THROTTLING__SECOND=20`
 3. Validate that the problem still occurs _without_ a proxy (to reduce the problem area)
 
-## File an issue so we can investigate
+### File an issue so we can investigate
 
 To help in diagnosing, please file a new issue with the following information:
 
@@ -41,13 +41,13 @@ If you are getting `403 Forbidden` similar to the following:
 
 then the application most likely hit throttling limits.
 
-### The Fix
+#### The Fix
 
 Increase the throttling limits by setting `PWP__THROTTLING__SECOND` to a greater value (e.g `20`)
 
 If that doesn't resolve the issue, consider issue #1387 and if it applies to you.
 
-## File an issue so we can investigate
+#### File an issue so we can investigate
 
 If still no solution has been found, please file a [new issue](https://github.com/pglombardo/PasswordPusher/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) with the following information:
 
@@ -72,16 +72,18 @@ If you are using `amazon`, `google` or `microsoft` for your `PWP__FILES__STORAGE
 
 Make sure that you have CORS configured for your backend storage.  [This is the relevant documentation](https://github.com/pglombardo/PasswordPusher/blob/master/Configuration.md#enabling-file-pushes) for your storage backend with instructions on how to configure CORS for your backend storage.
 
-If this doesn't apply or the solution doesn't resolve the issue for you, please file a new issue with the following information:
+#### File an issue so we can investigate
+
+If still no solution has been found, please file a [new issue](https://github.com/pglombardo/PasswordPusher/issues/new?assignees=&labels=bug&projects=&template=bug_report.md&title=) with the following information:
 
 1. Docker container image and version running
 2. Proxy in use and the relevant config
 3. A copy of the browser console log
-4. The application log available inside the container at `/opt/PasswordPusher/log/production.log`
+4. Set the environment variables `PWP__LOG_TO_STDOUT=true`, `PWP__LOG_LEVEL=debug` and reproduce the error (to generate debug logs)
+5. Attach the container log output to the new issue
+4. As a secondary option, the standard application log is available inside the container at `/opt/PasswordPusher/log/*.log`
 
 Also help reduce the problem area by testing if the problem occurs when using the application _without_ a proxy.
-
-Tip: You can alternatively have the container verbosely log to STDOUT by setting the environment variables `PWP__LOG_TO_STDOUT=true` and `PWP__LOG_LEVEL=debug`.
 
 Related issues: https://github.com/pglombardo/PasswordPusher/issues/794
 
