@@ -5,6 +5,7 @@ The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/
 
 # Self-hosted/Private Instance "How To's"
 
+* [[How to migrate to the Universal Container]]
 * Set a [[custom encryption key|How-to-Set-a-Custom-Encryption-Key-For-a-Private-Instance]]
 * [[Change application defaults|How-to-Change-Application-Defaults]]
 * [[Enable logins|How-To-Enable-Logins-for-a-Private-Instance]]
