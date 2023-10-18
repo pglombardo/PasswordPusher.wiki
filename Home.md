@@ -22,7 +22,6 @@ The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/
 
 # Other
 
-* [[How to Build Docker Containers from Source]]
 * [Periodic Background Tasks](https://github.com/pglombardo/PasswordPusher/wiki/Periodic-Background-Tasks) that can be run for database clean up and preemptive expiration.
 * [FAQ](https://pwpush.com/en/pages/faq)
 
