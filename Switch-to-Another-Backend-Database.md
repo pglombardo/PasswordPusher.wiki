@@ -2,13 +2,7 @@
 
 This page explains how to change the database backend **if you are developing the application or running from source code**.
 
-If you are using the Docker containers, then you can ignore this page.  Password Pusher already provides pre-built Docker containers configured for various backends:
-
-1. [pwpush-ephemeral](https://hub.docker.com/r/pglombardo/pwpush-ephemeral): Sqlite3 - non-concurrent temporary database that gets lost on container restart (ephemeral)
-2. [pwpush-postgres](https://hub.docker.com/r/pglombardo/pwpush-postgres): Postgres - application configured with a postgres backend
-3. [pwpush-mysql](https://hub.docker.com/r/pglombardo/pwpush-mysql): Mysql/Mariadb - application configured with a mysql backend
-
-See also the [Docker compose files](https://github.com/pglombardo/PasswordPusher/tree/master/containers/docker) available in the respective container directory which will launch a fully configured application instance.
+If you are using the Docker container, then you can ignore this page. Password Pusher already provides a pre-built [Docker container](https://github.com/pglombardo/PasswordPusher/tree/master/containers/docker) to be used with various backends.
 
 # Development Resources
 
