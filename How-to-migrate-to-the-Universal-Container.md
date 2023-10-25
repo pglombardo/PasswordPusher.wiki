@@ -36,7 +36,7 @@ DATABASE_URL=sqlite3:db/db.sqlite3
 # How to Migrate
 
 1. To be safe, make sure to have a backup of your data.
-2. Validate the existence of `DATABASE_URL` in your existing deployment
+2. Validate the existence of `DATABASE_URL` in your existing deployment (if ephemeral, no `DATABASE_URL` is required)
 3. Simply change the configured docker container image to [pglombardo/pwpush](https://hub.docker.com/r/pglombardo/pwpush) and restart
 4. Validate container output for any errors or warnings
 5. Once the application is booted, validate that your pre-existing data is still there.
