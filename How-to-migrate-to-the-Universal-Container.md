@@ -18,13 +18,13 @@ Some examples:
 
 ```bash
 # PostgreSQL
-DATABASE_URL=postgresql://passwordpusher_user:passwordpusher_passwd@postgres:5432/passwordpusher_db
+DATABASE_URL=postgresql://pwpush_user:pwpush_passwd@postgres:5432/pwpush_db
 
 # MySQL (note the prefix 'mysql2')
-DATABASE_URL=mysql2://passwordpusher_user:passwordpusher_passwd@mysql:3306/passwordpusher_db
+DATABASE_URL=mysql2://pwpush_user:pwpush_passwd@mysql:3306/pwpush_db
 
 # MariaDB (note the prefix 'mysql2')
-DATABASE_URL=mysql2://passwordpusher_user:passwordpusher_passwd@mariadb:3306/passwordpusher_db
+DATABASE_URL=mysql2://pwpush_user:pwpush_passwd@mariadb:3306/pwpush_db
 
 # SQLite3 (ephemeral/lost on container restart)
 DATABASE_URL=sqlite3:db/db.sqlite3
@@ -36,7 +36,12 @@ DATABASE_URL=sqlite3:db/db.sqlite3
 # How to Migrate
 
 1. To be safe, make sure to have a backup of your data.
-2. Validate the existence of `DATABASE_URL` in your existing deployment (if ephemeral, no `DATABASE_URL` is required)
+2. Validate the existence of `DATABASE_URL` in your existing deployment
+
+    **a.** If using PostgreSQL, MySQL or MariaDB, `DATABASE_URL` must be set to one of the values in the previous section
+
+    **b.** If using Ephemeral (data lost on container restart), `DATABASE_URL` is not required or alternatively `DATABASE_URL=sqlite3:db/db.sqlite3`
+
 3. Simply change the configured docker container image to [pglombardo/pwpush](https://hub.docker.com/r/pglombardo/pwpush) and restart
 4. Validate container output for any errors or warnings
 5. Once the application is booted, validate that your pre-existing data is still there.
