@@ -1,7 +1,7 @@
 
 # Viewing the Email Settings
 
-To better diagnose email related issues, open a console in the pwpush container and run the following:
+To better diagnose email related issues, you can open a console in the pwpush container and run the following to dump the configuration:
 
 ```
 docker exec -it <containerId> /bin/bash
@@ -31,4 +31,10 @@ Mail.deliver do
 end
 ```
 
-On error, output should be emitted.  Please include this in any issue that you file.
+On error, output will be omitted.  This should identify where the issue is.  Please include this in any issue that you file.
+
+# Other Resources
+
+Email configuration is unfortunately more problematic than I like given the range of setups, email servers, firewalls and more.  Thus far, there has been no easy answer to just make it work for everyone but that it ok.
+
+We've put together this page and the community has posted suggestions and solutions.  If you are still having issues with email, please [search the issues](https://github.com/search?q=repo%3Apglombardo%2FPasswordPusher+mail&type=issues&p=2) to see the solutions others have found.
