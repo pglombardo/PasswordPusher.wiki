@@ -33,6 +33,17 @@ end
 
 On error, output will be omitted.  This should identify where the issue is.  Please include this in any issue that you file.
 
+# TLS
+
+Some have found luck by modifying the `smtp_starttls` and `smtp_enable_starttls_auto` settings.
+
+```sh
+[1] pry(main)> Settings.mail
+=> #<Config::Options raise_delivery_errors=false, smtp_port=587, smtp_authentication="plain", smtp_enable_starttls_auto=true, smtp_open_timeout=10, smtp_read_timeout=10>
+```
+
+See the [settings.yml](https://github.com/pglombardo/PasswordPusher/blob/master/config/settings.yml#L714-L720) for more details on these settings.
+
 # Other Resources
 
 Email configuration is unfortunately more problematic than I like given the range of setups, email servers, firewalls and more.  Thus far, there has been no easy answer to just make it work for everyone but that it ok.
