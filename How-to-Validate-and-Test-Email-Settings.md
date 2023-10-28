@@ -39,7 +39,13 @@ Some have found luck by modifying the `smtp_starttls` and `smtp_enable_starttls_
 
 ```sh
 [1] pry(main)> Settings.mail
-=> #<Config::Options raise_delivery_errors=false, smtp_port=587, smtp_authentication="plain", smtp_enable_starttls_auto=true, smtp_open_timeout=10, smtp_read_timeout=10>
+=> #<Config::Options raise_delivery_errors=false,
+                     smtp_port=587,
+                     smtp_authentication="plain",
+                     smtp_enable_starttls_auto=true,
+                     smtp_open_timeout=10,
+                     smtp_read_timeout=10
+>
 ```
 
 See the [settings.yml](https://github.com/pglombardo/PasswordPusher/blob/master/config/settings.yml#L714-L720) for more details on these settings.
