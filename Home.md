@@ -10,6 +10,7 @@ The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/
 * [[Change application defaults|How-to-Change-Application-Defaults]]
 * [[Enable logins|How-To-Enable-Logins-for-a-Private-Instance]]
 * [[Rebrand the application|How-to-Re-brand-a-Private-Instance]]
+* [[How to Validate and Test Email Settings]]
 
 # Integrations
 
