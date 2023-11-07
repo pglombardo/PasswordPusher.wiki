@@ -47,7 +47,7 @@ For SQLite3, the `DATABASE_URL` typically looks like this:
    postgres://myuser:mypassword@localhost:5432/mydatabase
    ```
 
-Note: `Hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
+Note: `hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
 
 # MySQL
 
@@ -69,7 +69,7 @@ Note: `Hostname` with underscores are not supported.  See [#1602](https://github
    mysql2://myuser:mypassword@localhost:3306/mydatabase
    ```
 
-Note: `Hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
+Note: `hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
 
 
 # MariaDB
@@ -92,7 +92,7 @@ Note: `Hostname` with underscores are not supported.  See [#1602](https://github
    mysql2://myuser:mypassword@localhost:3306/mydatabase
    ```
 
-Note: `Hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
+Note: `hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
 
 
 Remember to replace the placeholders in these examples (e.g., `username`, `password`, `hostname`, `port`, `database_name`) with the actual credentials and database information for your specific setup. The `DATABASE_URL` is a standardised way to specify database connection details and is commonly used in various deployment environments and hosting platforms.
