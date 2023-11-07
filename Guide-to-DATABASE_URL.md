@@ -93,5 +93,6 @@ Remember to replace the placeholders in these examples (e.g., `username`, `passw
 
 * [Docker Compose Files](https://github.com/pglombardo/PasswordPusher/tree/master/containers/docker/pwpush)
 * `Hostname` with underscores are not supported!  See #1602
+* Example [.dockerenv file](https://github.com/pglombardo/PasswordPusher/blob/master/containers/docker/pwpush-docker-env-file)
 
 
