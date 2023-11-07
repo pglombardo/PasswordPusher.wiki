@@ -17,7 +17,7 @@ The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/
 * [Alfred Workflow](http://www.packal.org/workflow/passwordpusher)
 * [Slack Slash Commands](https://github.com/pglombardo/PasswordPusher/wiki/PasswordPusher-&-Slack:-Custom-Slash-Command)
 
-# 3rd Party Tools that Interface with Password Pusher
+# 3rd Party Tools
 
 * See the [tools page on pwpush.com](https://pwpush.com/en/pages/tools)
 
