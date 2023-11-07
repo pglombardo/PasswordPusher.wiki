@@ -1,6 +1,6 @@
 # What is DATABASE_URL
 
-DATABASE_URL is an environment variable that contains a URL string with information needed to connect to a database. This URL includes details like the database type (e.g., PostgreSQL, MySQL), the host, port, database name, and authentication credentials.
+`DATABASE_URL` is an environment variable that contains a URL string with information needed to connect to a database. This URL includes details like the database type (e.g., PostgreSQL, MySQL), the host, port, database name, and authentication credentials.
 
 There are three types supported by the application:
 
