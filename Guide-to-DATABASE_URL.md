@@ -47,6 +47,8 @@ For SQLite3, the `DATABASE_URL` typically looks like this:
    postgres://myuser:mypassword@localhost:5432/mydatabase
    ```
 
+Note: `Hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
+
 # MySQL
 
    For MySQL, the `DATABASE_URL` format is similar to PostgreSQL:
@@ -66,6 +68,9 @@ For SQLite3, the `DATABASE_URL` typically looks like this:
    ```
    mysql2://myuser:mypassword@localhost:3306/mydatabase
    ```
+
+Note: `Hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
+
 
 # MariaDB
 
@@ -87,12 +92,14 @@ For SQLite3, the `DATABASE_URL` typically looks like this:
    mysql2://myuser:mypassword@localhost:3306/mydatabase
    ```
 
+Note: `Hostname` with underscores are not supported.  See [#1602](https://github.com/pglombardo/PasswordPusher/issues/1602)
+
+
 Remember to replace the placeholders in these examples (e.g., `username`, `password`, `hostname`, `port`, `database_name`) with the actual credentials and database information for your specific setup. The `DATABASE_URL` is a standardised way to specify database connection details and is commonly used in various deployment environments and hosting platforms.
 
 # See Also
 
 * [Docker Compose Files](https://github.com/pglombardo/PasswordPusher/tree/master/containers/docker/pwpush)
-* `Hostname` with underscores are not supported!  See #1602
 * Example [.dockerenv file](https://github.com/pglombardo/PasswordPusher/blob/master/containers/docker/pwpush-docker-env-file)
 * [Helm Charts](https://github.com/pglombardo/PasswordPusher/tree/master/containers/helm)
 
