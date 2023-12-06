@@ -20,8 +20,8 @@ There are background tasks that can be run periodically on your Password Pusher 
 These tasks live in `lib/tasks/pwpush.rake` and can be run as follows:
 
 ```
-rails daily_expiration
-rails delete_expired_and_anonymous
+/opt/PasswordPusher/bin/rails daily_expiration
+/opt/PasswordPusher/bin/rails delete_expired_and_anonymous
 ```
 
 Heroku Example:
