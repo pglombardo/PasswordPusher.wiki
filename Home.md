@@ -12,6 +12,7 @@ The [PasswordPusher JSON API](https://github.com/pglombardo/PasswordPusher/wiki/
 * [[Enable logins|How-To-Enable-Logins-for-a-Private-Instance]]
 * [[Rebrand the application|How-to-Re-brand-a-Private-Instance]]
 * [[How to Validate and Test Email Settings]]
+* Environment variable: [[SECRET_KEY_BASE]]
 
 # Integrations
 
