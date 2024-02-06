@@ -33,11 +33,7 @@ if you are executing a POST with `ContentType: application/json`, instead use va
 ```
 _See also [#106](https://github.com/pglombardo/PasswordPusher/issues/106#issuecomment-520257587) about using JSON with POST._
 
-You can test it in your browsers' Javascript console by going to the front page of Password Pusher and enter:
-
-    $.post('https://pwpush.com/p.json',{ 'password[payload]': 'mypassword', 'password[expire_after_days]': '2', 'password[expire_after_views]': '10' }, function(data) { alert(data.url_token) } )
-
-Or do it via `curl`:
+via `curl`:
 
     curl -X POST --data "password[payload]=mypassword&password[expire_after_days]=2&password[expire_after_views]=10" https://pwpush.com/p.json
 
