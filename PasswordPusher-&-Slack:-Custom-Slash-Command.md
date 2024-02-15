@@ -1,3 +1,11 @@
+# Unsupported
+
+_Unfortunately, this integration no longer works._
+
+This integration support was written in 2018 and much of the code has changed since then.  If you would push to have this re-implemented, please let me know by voting [here](https://github.com/pglombardo/PasswordPusher/discussions/403).
+
+# Original Documentation
+
 ![pwpush-slack](https://user-images.githubusercontent.com/395132/48428176-b7bd8280-e76a-11e8-87a7-ed1ea9dab4f1.png)
 
 I plan to eventually offer an official PasswordPusher Slack app that would be listed in their directory but in the meantime you can add a custom slash command with the settings below.  This method is also preferred if you want to point your Slack integration at your private PasswordPusher instance (instead of pwpush.com).
