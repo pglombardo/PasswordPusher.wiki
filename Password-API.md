@@ -37,6 +37,27 @@ via `curl`:
 
     curl -X POST --data "password[payload]=mypassword&password[expire_after_days]=2&password[expire_after_views]=10" https://pwpush.com/p.json
 
+or paste this into your browser console for the pwpush.com page:
+
+```javascript
+fetch(
+  "https://pwpush.com/p.json", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      password: {
+        payload: "mypassword",
+        expire_after_days: 2,
+        expire_after_views: 10
+      }
+    })
+  })
+  .then(response => response.json())
+  .then(data => { console.log("Share this secret URL: https://pwpush.com/p/" + data.url_token); });
+```
+
 # Other Endpoints
 
 You can append `.json` to any URL and you will get a JSON response instead of HTML.
