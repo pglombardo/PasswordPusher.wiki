@@ -3,6 +3,15 @@
 
 The quickest way to get to the root cause of SMTP issues is to try and send an email from the application console.  On error, this will dump out the exact issue to be fixed.
 
+# Enable Error Reporting
+
+Make sure to enable `raise_delivery_errors` in your settings.yml (or `PWP__MAIL__RAISE_DELIVERY_ERRORS=true`).
+
+```yaml
+mail:
+  raise_delivery_errors: true
+```
+
 ## Send an Email from the Application Console
 
 _Note: The following commands are available since v1.39.8.  Make sure to run that version or later to before attempting._
