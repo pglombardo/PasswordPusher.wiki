@@ -5,11 +5,13 @@ The quickest way to get to the root cause of SMTP issues is to try and send an e
 
 ## Send an Email from the Application Console
 
-Open a shell into the Docker container and start the "rails console":
+_Note: The following commands are available since v1.39.8.  Make sure to run that version or later to before attempting._
+
+Open a shell into the Docker container and start the application console:
 
 ```sh
 docker exec -it <containerId> /bin/bash
-./bin/rails console
+./bin/pwpush console
 ```
 
 Run this code snippet to manually send an email. Replace the destination email address to your own:
@@ -17,8 +19,6 @@ Run this code snippet to manually send an email. Replace the destination email a
 ```ruby
 TestMailer.send_test_email("user@example.com").deliver_now
 ```
-
-_Note: This command (`TestMailer`) is available since v1.39.8.  Make sure to run that version or later to execute this line._
 
 On error, output will be omitted.  This should identify where the issue is.  Please include this in any issue that you file.
 
