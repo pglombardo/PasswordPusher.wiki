@@ -23,7 +23,7 @@ docker exec -it <containerId> /bin/bash
 ./bin/pwpush console
 ```
 
-Run this code snippet to manually send an email. Replace the destination email address to your own:
+Run this code snippet to manually send an email. Replace the destination email address with your own:
 
 ```ruby
 TestMailer.send_test_email("user@example.com").deliver_now
