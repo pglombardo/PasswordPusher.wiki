@@ -66,6 +66,7 @@ Content-Transfer-Encoding: quoted-printable
 ```yaml
 mail:
   raise_delivery_errors: true
+
   smtp_address: smtp.gmail.com
   smtp_port: 587
   smtp_authentication: plain
