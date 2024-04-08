@@ -1,17 +1,9 @@
 
-# Viewing the Email Settings
-
-To better diagnose email related issues, you can open a console in the pwpush container and run the following to dump the configuration:
-
-```
-docker exec -it <containerId> /bin/bash
-./bin/rails console
-Rails.application.config.action_mailer.smtp_settings
-```
-
-That last command will output the Mail settings.  Validate that the settings are correct.  If you file an issue, please include this information (with sensitive information removed).
-
 # Manually Test Email Delivery
+
+The quickest way to get to the root cause of SMTP issues is to try and send an email from the application console.  On error, this will dump out the exact issue to be fixed.
+
+## Send an Email from the Application Console
 
 Open a shell into the Docker container and start the "rails console":
 
@@ -20,41 +12,43 @@ docker exec -it <containerId> /bin/bash
 ./bin/rails console
 ```
 
-Run this code snippet to manually send an email. Replace those email addresses with something valid:
+Run this code snippet to manually send an email. Replace the destination email address to your own:
 
 ```ruby
-Mail.deliver do
-  to 'your@email.com'
-  from 'your@email.com'
-  subject 'testing mail'
-  body 'testing mail'
-end
+TestMailer.send_test_email("user@example.com").deliver_now
 ```
+
+_Note: This command (`TestMailer`) is available since v1.39.8.  Make sure to run that version or later to execute this line._
 
 On error, output will be omitted.  This should identify where the issue is.  Please include this in any issue that you file.
 
-# TLS
+On success, you should receive an email in your inbox.
 
-Some have found luck by modifying the `smtp_starttls` and `smtp_enable_starttls_auto` settings.
+## Example Success Output
 
-```sh
-[1] pry(main)> Settings.mail
-=> #<Config::Options raise_delivery_errors=false,
-                     smtp_port=587,
-                     smtp_authentication="plain",
-                     smtp_enable_starttls_auto=true,
-                     smtp_open_timeout=10,
-                     smtp_read_timeout=10
->
+```bash
+[1] pry(main)> TestMailer.send_test_email("user@example.com").deliver_now
+TestMailer#send_test_email: processed outbound mail in 17.3ms
+Delivered mail 66140798893ec_10d05170c-4d3@The-Host.local.mail (2078.2ms)
+Date: Mon, 08 Apr 2024 17:04:56 +0200
+From: Password Pusher <pglombardo@pwpush.com>
+To: user@example.com
+Message-ID: <66140798893ec_10d05170c-4d3@The-Host.local.mail>
+Subject: Test Email from Password Pusher
+Mime-Version: 1.0
+Content-Type: text/plain;
+ charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+=E2=AD=90 If you are reading this, sending email works! =E2=AD=90=
+
+=> #<Mail::Message:25660, Multipart: false, Headers: <Date: Mon, 08 Apr 2024 17:04:56 +0200>, 
+<From: "Password Pusher" <pglombardo@pwpush.com>>, <To: user@example.com>, 
+<Message-ID: <66140798893ec_10d05170c-4d3@The-Studio.local.mail>>, 
+<Subject: Test Email from Password Pusher>, <Mime-Version: 1.0>, 
+<Content-Type: text/plain>, <Content-Transfer-Encoding: quoted-printable>>
+[2] pry(main)>
 ```
-
-See the [settings.yml](https://github.com/pglombardo/PasswordPusher/blob/master/config/settings.yml#L714-L720) for more details on these settings.
-
-# Other Resources
-
-Email configuration is unfortunately more problematic than I like given the range of setups, email servers, firewalls and more.  Thus far, there has been no easy answer to just make it work for everyone but that it ok.
-
-We've put together this page and the community has posted suggestions and solutions.  If you are still having issues with email, please [search the issues](https://github.com/search?q=repo%3Apglombardo%2FPasswordPusher+mail&type=issues&p=2) to see the solutions others have found.
 
 # Known Working Configurations
 
@@ -101,3 +95,39 @@ mail:
   smtp_read_timeout: 10
   mailer_sender: '"Your Name" <name@domain.com>'
 ```
+
+# Other
+
+Email configuration is unfortunately more problematic than I like given the range of setups, email servers, firewalls and more.  Thus far, there has been no easy answer to just make it work for everyone (yet).
+
+If you've gone through this page and are still having issues with email, please [search the issues](https://github.com/search?q=repo%3Apglombardo%2FPasswordPusher+mail&type=issues&p=2) to see the solutions others have found.
+
+
+# Viewing the Email Settings
+
+To better diagnose email related issues, you can open a console in the pwpush container and run the following to dump the configuration:
+
+```
+docker exec -it <containerId> /bin/bash
+./bin/rails console
+Rails.application.config.action_mailer.smtp_settings
+```
+
+That last command will output the Mail settings.  Validate that the settings are correct.  If you file an issue, please include this information (with sensitive information removed).
+
+# TLS
+
+Some have found luck by modifying the `smtp_starttls` and `smtp_enable_starttls_auto` settings.
+
+```sh
+[1] pry(main)> Settings.mail
+=> #<Config::Options raise_delivery_errors=false,
+                     smtp_port=587,
+                     smtp_authentication="plain",
+                     smtp_enable_starttls_auto=true,
+                     smtp_open_timeout=10,
+                     smtp_read_timeout=10
+>
+```
+
+See the [settings.yml](https://github.com/pglombardo/PasswordPusher/blob/master/config/settings.yml#L714-L720) for more details on these settings.
