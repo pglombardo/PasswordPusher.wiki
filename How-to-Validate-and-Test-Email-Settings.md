@@ -58,18 +58,45 @@ We've put together this page and the community has posted suggestions and soluti
 
 # Known Working Configurations
 
+## GMail
+
+```yaml
+mail:
+  raise_delivery_errors: true
+  smtp_address: smtp.gmail.com
+  smtp_port: 587
+  smtp_authentication: plain
+  smtp_user_name: <your gmail email>
+  smtp_password: <Application-specific password>
+
+  smtp_enable_starttls_auto: true
+
+  smtp_open_timeout: 10
+  smtp_read_timeout: 10
+```
+
+GMail requires an application specific password.  If you try to use your account password, an error is raised:
+
+```Net::SMTPAuthenticationError: 534-5.7.9 Application-specific password required.```
+
+See [Google: Sign in with app passwords](https://support.google.com/accounts/answer/185833?hl=en).
+
+
 ## Sendgrid
 
 ```yaml
 mail:
   raise_delivery_errors: true
+
   smtp_address: smtp.sendgrid.net
   smtp_port: 587
   smtp_authentication: plain
   smtp_user_name: apikey
   smtp_password: <your password>
+
   smtp_starttls: true
   smtp_enable_starttls_auto: true
+
   smtp_open_timeout: 10
   smtp_read_timeout: 10
   mailer_sender: '"Your Name" <name@domain.com>'
