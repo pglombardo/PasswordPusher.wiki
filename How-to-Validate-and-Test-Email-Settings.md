@@ -20,7 +20,7 @@ Run this code snippet to manually send an email. Replace the destination email a
 TestMailer.send_test_email("user@example.com").deliver_now
 ```
 
-On error, output will be omitted.  This should identify where the issue is.  Please include this in any issue that you file.
+On error, output will be displayed.  This should identify where the issue is.  Please include this in any issue that you file.
 
 On success, you should receive an email in your inbox.
 
