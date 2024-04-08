@@ -55,3 +55,22 @@ See the [settings.yml](https://github.com/pglombardo/PasswordPusher/blob/master/
 Email configuration is unfortunately more problematic than I like given the range of setups, email servers, firewalls and more.  Thus far, there has been no easy answer to just make it work for everyone but that it ok.
 
 We've put together this page and the community has posted suggestions and solutions.  If you are still having issues with email, please [search the issues](https://github.com/search?q=repo%3Apglombardo%2FPasswordPusher+mail&type=issues&p=2) to see the solutions others have found.
+
+# Known Working Configurations
+
+## Sendgrid
+
+```yaml
+mail:
+  raise_delivery_errors: true
+  smtp_address: smtp.sendgrid.net
+  smtp_port: 587
+  smtp_authentication: plain
+  smtp_user_name: apikey
+  smtp_password: <your password>
+  smtp_starttls: true
+  smtp_enable_starttls_auto: true
+  smtp_open_timeout: 10
+  smtp_read_timeout: 10
+  mailer_sender: '"Your Name" <name@domain.com>'
+```
