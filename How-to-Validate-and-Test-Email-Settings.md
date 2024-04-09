@@ -85,6 +85,31 @@ GMail requires an application specific password.  If you try to use your account
 
 See [Google: Sign in with app passwords](https://support.google.com/accounts/answer/185833?hl=en).
 
+## Microsoft 365 / Exchange Online
+
+Contributed by @mathsyx69 in [#2013](https://github.com/pglombardo/PasswordPusher/issues/2013#issuecomment-2045823483)
+
+> The authentication method "plain" isn't supported by smtp.office365.com but the method "login" is supported.
+
+```yaml
+mail:
+  raise_delivery_errors: true
+
+  smtp_address: 'smtp.office365.com'
+  smtp_user_name: 'm365 email'
+  smtp_password: 'm365 password'
+  #smtp_domain: 'outlook.com' //optional it work with or without it
+  smtp_port: '587'
+  smtp_authentication: 'login'
+
+  smtp_starttls: true
+  smtp_enable_starttls_auto: true
+
+  smtp_open_timeout: 10
+  smtp_read_timeout: 10
+
+  mailer_sender: '"Password Pusher" <m365 email>'
+```
 
 ## Sendgrid
 
