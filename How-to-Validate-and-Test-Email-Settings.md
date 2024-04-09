@@ -138,7 +138,7 @@ Email configuration is unfortunately more problematic than I like given the rang
 If you've gone through this page and are still having issues with email, please [search the issues](https://github.com/search?q=repo%3Apglombardo%2FPasswordPusher+mail&type=issues&p=2) to see the solutions others have found.
 
 
-## Viewing the Email Settings
+## Viewing the SMTP Settings
 
 To better diagnose email related issues, you can open a console in the pwpush container and run the following to dump the configuration:
 
