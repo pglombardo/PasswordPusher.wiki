@@ -149,20 +149,3 @@ Rails.application.config.action_mailer.smtp_settings
 ```
 
 That last command will output the Mail settings.  Validate that the settings are correct.  If you file an issue, please include this information (with sensitive information removed).
-
-## TLS
-
-Some have found luck by modifying the `smtp_starttls` and `smtp_enable_starttls_auto` settings.
-
-```sh
-[1] pry(main)> Settings.mail
-=> #<Config::Options raise_delivery_errors=false,
-                     smtp_port=587,
-                     smtp_authentication="plain",
-                     smtp_enable_starttls_auto=true,
-                     smtp_open_timeout=10,
-                     smtp_read_timeout=10
->
-```
-
-See the [settings.yml](https://github.com/pglombardo/PasswordPusher/blob/master/config/settings.yml#L714-L720) for more details on these settings.
