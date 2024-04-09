@@ -157,7 +157,7 @@ To better diagnose email related issues, you can open a console in the pwpush co
 
 ```
 docker exec -it <containerId> /bin/bash
-./bin/rails console
+./bin/pwpush console
 Rails.application.config.action_mailer.smtp_settings
 ```
 
