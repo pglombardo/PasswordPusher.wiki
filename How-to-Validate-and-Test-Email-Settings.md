@@ -36,13 +36,26 @@ On success, you should receive an email in your inbox.
 ## Example Success Output
 
 ```bash
-[1] pry(main)> TestMailer.send_test_email("user@example.com").deliver_now
-TestMailer#send_test_email: processed outbound mail in 17.3ms
-Delivered mail 66140798893ec_10d05170c-4d3@The-Host.local.mail (2078.2ms)
-Date: Mon, 08 Apr 2024 17:04:56 +0200
+╰─ ./bin/pwpush console
+Password Pusher Version: 1.39.8
+Loading development environment (Rails 7.1.3.2)
+[1] pry(main)> TestMailer.send_test_email('user@domain.com').deliver_now
+
+--> Configured FROM: address: '"Password Pusher" <pglombardo@pwpush.com>'
+--> raise_delivery_errors is set to true in the configuration.  This will raise an error if the email fails to send.
+--> Attempting to send a test email to user@domain.com...
+--> It seems that the Email sent successfully!  Check destination inbox for the test email.
+
+--> If you see an error, please paste this output into a GitHub issue for help.
+  --> Make sure that no sensitive data is included.
+  --> https://github.com/pglombardo/PasswordPusher/issues/new/choose
+
+TestMailer#send_test_email: processed outbound mail in 15.6ms
+Delivered mail 6615a15c85a96_6c3b170c6251@The-Studio.local.mail (5413.4ms)
+Date: Tue, 09 Apr 2024 22:13:16 +0200
 From: Password Pusher <pglombardo@pwpush.com>
-To: user@example.com
-Message-ID: <66140798893ec_10d05170c-4d3@The-Host.local.mail>
+To: user@domain.com
+Message-ID: <6615a15c85a96_6c3b170c6251@The-Studio.local.mail>
 Subject: Test Email from Password Pusher
 Mime-Version: 1.0
 Content-Type: text/plain;
@@ -51,10 +64,10 @@ Content-Transfer-Encoding: quoted-printable
 
 =E2=AD=90 If you are reading this, sending email works! =E2=AD=90=
 
-=> #<Mail::Message:25660, Multipart: false, Headers: <Date: Mon, 08 Apr 2024 17:04:56 +0200>, 
-<From: "Password Pusher" <pglombardo@pwpush.com>>, <To: user@example.com>, 
-<Message-ID: <66140798893ec_10d05170c-4d3@The-Studio.local.mail>>, 
-<Subject: Test Email from Password Pusher>, <Mime-Version: 1.0>, 
+=> #<Mail::Message:25660, Multipart: false, Headers: <Date: Tue, 09 Apr 2024 22:13:16 +0200>,
+<From: "Password Pusher" <pglombardo@pwpush.com>>, <To: user@domain.com>,
+<Message-ID: <6615a15c85a96_6c3b170c6251@The-Studio.local.mail>>,
+<Subject: Test Email from Password Pusher>, <Mime-Version: 1.0>,
 <Content-Type: text/plain>, <Content-Transfer-Encoding: quoted-printable>>
 [2] pry(main)>
 ```
