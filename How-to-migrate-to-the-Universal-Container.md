@@ -2,7 +2,11 @@
 
 In release [v1.32.0](https://github.com/pglombardo/PasswordPusher/releases/tag/v1.32.0) a new universal container ([pglombardo/pwpush](https://hub.docker.com/r/pglombardo/pwpush)) was introduced.  This container replaces the legacy `pwpush-ephemeral`, `pwpush-postgres` and `pwpush-mysql` containers.  But don't worry - migration is easy.
 
-The legacy containers will continue to be updated and released for the time period.  At some point in the future, these containers will be deprecated entirely with no further updates.
+**The legacy containers have been deprecated and are no longer updated**.
+
+tldr; use the new universal container 
+
+    docker run -p "5100:5100" -e DATABASE_URL=<read-below> pglombardo/pwpush:latest
 
 # Whats the Difference?
 
